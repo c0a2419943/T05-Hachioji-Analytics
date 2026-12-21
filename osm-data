@@ -1,0 +1,5255 @@
+{
+ "source": "OpenStreetMap",
+ "license": "ODbL",
+ "attribution": "© OpenStreetMap contributors",
+ "fetchedAt": "2026-12-21T07:42:56.000Z",
+ "osmTimestamp": "2026-12-21T07:42:01Z",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "radius": 500,
+ "areas": [
+  {
+   "name": "八王子駅",
+   "machirepoAreaId": "b6731b09-a23a-41b5-9792-64f7b41b81eb",
+   "lat": 35.655383484369814,
+   "lng": 139.33982805600473
+  },
+  {
+   "name": "八王子みなみ野駅北口",
+   "machirepoAreaId": "31532c7c-2033-48bc-ab7d-be6249f7f055",
+   "lat": 35.632511663489694,
+   "lng": 139.32897031921487
+  },
+  {
+   "name": "西八王子駅南口",
+   "machirepoAreaId": "5276b04b-2538-4d7f-ab98-0a97700620ab",
+   "lat": 35.6557361412487,
+   "lng": 139.31324493542368
+  },
+  {
+   "name": "八王子みなみ野駅南口",
+   "machirepoAreaId": "5f66c67d-4da6-46d3-9895-88dede54ae89",
+   "lat": 35.631265296819,
+   "lng": 139.3328718275123
+  },
+  {
+   "name": "八王子駅南口",
+   "machirepoAreaId": "889f99ab-25fb-40f8-b230-8abd9fa83953",
+   "lat": 35.65432158503435,
+   "lng": 139.33824862552763
+  },
+  {
+   "name": "西八王子駅北口",
+   "machirepoAreaId": "d565b492-d57d-4a3c-9d26-aa72a78b3e62",
+   "lat": 35.65724634438456,
+   "lng": 139.31172325705498
+  },
+  {
+   "name": "八王子駅北口",
+   "machirepoAreaId": "ecc97910-559e-4b60-8175-0686fb83f47a",
+   "lat": 35.656836233861796,
+   "lng": 139.33871949545258
+  }
+ ],
+ "stations": [
+  {
+   "sourceId": "node/280475835",
+   "name": "八王子みなみ野",
+   "lat": 35.6312559,
+   "lng": 139.3309341,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/280475844",
+   "name": "片倉",
+   "lat": 35.6398013,
+   "lng": 139.3414342,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/280476769",
+   "name": "相原",
+   "lat": 35.6068438,
+   "lng": 139.3316885,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/281458957",
+   "name": "狭間",
+   "lat": 35.6405959,
+   "lng": 139.2933098,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/281459052",
+   "name": "めじろ台",
+   "lat": 35.6434031,
+   "lng": 139.30772,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/281459064",
+   "name": "山田",
+   "lat": 35.6444148,
+   "lng": 139.3211783,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/281459067",
+   "name": "京王片倉",
+   "lat": 35.6443504,
+   "lng": 139.3370743,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/298329480",
+   "name": "北八王子",
+   "lat": 35.6694474,
+   "lng": 139.3634506,
+   "operator": null
+  },
+  {
+   "sourceId": "node/298330909",
+   "name": "小宮",
+   "lat": 35.6855706,
+   "lng": 139.3688288,
+   "operator": null
+  },
+  {
+   "sourceId": "node/2559434104",
+   "name": "八王子",
+   "lat": 35.655389,
+   "lng": 139.3394669,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/2559434109",
+   "name": "日野",
+   "lat": 35.679389,
+   "lng": 139.3938458,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/2559434142",
+   "name": "西八王子",
+   "lat": 35.6565227,
+   "lng": 139.3124161,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/2559434167",
+   "name": "豊田",
+   "lat": 35.6595146,
+   "lng": 139.3814849,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/3622405815",
+   "name": "高尾",
+   "lat": 35.64166,
+   "lng": 139.2816337,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/3622405816",
+   "name": "高尾",
+   "lat": 35.6423428,
+   "lng": 139.2826625,
+   "operator": "東日本旅客鉄道"
+  },
+  {
+   "sourceId": "node/6011451203",
+   "name": "多摩動物公園",
+   "lat": 35.6486656,
+   "lng": 139.4037336,
+   "operator": "多摩都市モノレール"
+  },
+  {
+   "sourceId": "node/6054786520",
+   "name": "京王八王子",
+   "lat": 35.6579228,
+   "lng": 139.3430194,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7683043067",
+   "name": "多摩動物公園",
+   "lat": 35.6491085,
+   "lng": 139.4045053,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7683074728",
+   "name": "平山城址公園",
+   "lat": 35.647517,
+   "lng": 139.3803307,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7683105642",
+   "name": "南平",
+   "lat": 35.6546404,
+   "lng": 139.3919562,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7683115271",
+   "name": "長沼",
+   "lat": 35.6427981,
+   "lng": 139.3659307,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7683133748",
+   "name": "北野",
+   "lat": 35.6446036,
+   "lng": 139.3540839,
+   "operator": "京王電鉄"
+  },
+  {
+   "sourceId": "node/7834562502",
+   "name": "南大沢",
+   "lat": 35.6141445,
+   "lng": 139.3799374,
+   "operator": "京王電鉄"
+  }
+ ],
+ "restaurants": [
+  {
+   "source": "osm",
+   "sourceId": "node/274307268",
+   "lat": 35.6320286,
+   "lng": 139.3285563,
+   "name": "モスバーガー",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/296028480",
+   "lat": 35.6341971,
+   "lng": 139.3303268,
+   "name": "Barmian",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1649229710",
+   "lat": 35.6576369,
+   "lng": 139.3366391,
+   "name": "マクドナルド",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1649229711",
+   "lat": 35.6591265,
+   "lng": 139.3396826,
+   "name": "モスバーガー",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1942388179",
+   "lat": 35.6588193,
+   "lng": 139.3382902,
+   "name": "ケンタッキーフライドチキン",
+   "genre": "fast_food / chicken",
+   "category": "ファストフード",
+   "hours": "Mo-Su 10:00-22:30",
+   "address": "東京都八王子市東町1310",
+   "url": "http://pshop.kfc.co.jp/b/kfc/info/0031/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138564047",
+   "lat": 35.6554634,
+   "lng": 139.3354448,
+   "name": "G.M.",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138591925",
+   "lat": 35.6551,
+   "lng": 139.336579,
+   "name": "B-RIVER",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138601201",
+   "lat": 35.655052,
+   "lng": 139.33676,
+   "name": "スナック ニューマイヤミ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138702868",
+   "lat": 35.655752,
+   "lng": 139.339244,
+   "name": "いろり庵きらく",
+   "genre": "fast_food / noodle;soba",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": "東京都八王子市旭町一丁目1",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138710471",
+   "lat": 35.655037,
+   "lng": 139.340078,
+   "name": "そばうどん",
+   "genre": "fast_food / noodle",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139771086",
+   "lat": 35.655707,
+   "lng": 139.341331,
+   "name": "NICO CAFE",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139787282",
+   "lat": 35.657068,
+   "lng": 139.33799,
+   "name": "松屋",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": "24/7",
+   "address": "東京都八王子市旭町71",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139789684",
+   "lat": 35.657079,
+   "lng": 139.337976,
+   "name": "天狗",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139790693",
+   "lat": 35.6572096,
+   "lng": 139.3377936,
+   "name": "わん",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139792280",
+   "lat": 35.6575617,
+   "lng": 139.3376253,
+   "name": "日本油党 八王子支部",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": "https://www.aburatou.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139793746",
+   "lat": 35.6575009,
+   "lng": 139.3377857,
+   "name": "バーミヤン",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": "10:00-23:30",
+   "address": null,
+   "url": "https://store-info.skylark.co.jp/bamiyan/map/171623/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139793997",
+   "lat": 35.6573703,
+   "lng": 139.3379298,
+   "name": "バーガーキング",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139794100",
+   "lat": 35.657419,
+   "lng": 139.337406,
+   "name": "温野菜",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139796305",
+   "lat": 35.6581362,
+   "lng": 139.3366963,
+   "name": "ラーメン専門店 竹の家",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139797781",
+   "lat": 35.6580708,
+   "lng": 139.336503,
+   "name": "築地銀だこ",
+   "genre": "fast_food / takoyaki",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139800458",
+   "lat": 35.6581793,
+   "lng": 139.3362842,
+   "name": "Hub 八王子店",
+   "genre": "pub / irish",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139800608",
+   "lat": 35.658207,
+   "lng": 139.3362472,
+   "name": "山桜",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139801010",
+   "lat": 35.6583411,
+   "lng": 139.3360712,
+   "name": "上海生煎饅頭屋",
+   "genre": "fast_food / chinese;dumplings",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139801865",
+   "lat": 35.6586455,
+   "lng": 139.3355756,
+   "name": "味の天徳",
+   "genre": "fast_food / noodle",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139807470",
+   "lat": 35.6592088,
+   "lng": 139.3346604,
+   "name": "CoCo壱番屋",
+   "genre": "restaurant / curry;japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139807892",
+   "lat": 35.65941,
+   "lng": 139.334402,
+   "name": "万清",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139834472",
+   "lat": 35.6583797,
+   "lng": 139.3417258,
+   "name": "Piemonte",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2152778744",
+   "lat": 35.658082,
+   "lng": 139.3433136,
+   "name": "おや福幸",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2234973968",
+   "lat": 35.6573859,
+   "lng": 139.3433015,
+   "name": "ととしぐれ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2257774365",
+   "lat": 35.6536009,
+   "lng": 139.340786,
+   "name": "や台ずし八王子南口町",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": "Su-Th 16:00-00:00; Fr-Sa 16:00-02:00",
+   "address": "八王子市子安町1丁目96",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2257781802",
+   "lat": 35.653751,
+   "lng": 139.344293,
+   "name": "カフェテラス コスモス",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2299148680",
+   "lat": 35.653584,
+   "lng": 139.341419,
+   "name": "お弁当のミサワ",
+   "genre": "fast_food",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2329365868",
+   "lat": 35.655879,
+   "lng": 139.344504,
+   "name": "おんちゃん",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119227",
+   "lat": 35.6537951,
+   "lng": 139.3384519,
+   "name": "安べゑ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119228",
+   "lat": 35.6537966,
+   "lng": 139.3384399,
+   "name": "目利きの銀次",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119978",
+   "lat": 35.6527411,
+   "lng": 139.3382403,
+   "name": "ラーメンのデパート 宮城",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345120144",
+   "lat": 35.652047,
+   "lng": 139.338624,
+   "name": "福記飯店",
+   "genre": "pub / chinese",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345120446",
+   "lat": 35.651901,
+   "lng": 139.339427,
+   "name": "らーめんおがわ",
+   "genre": "fast_food",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345120560",
+   "lat": 35.651858,
+   "lng": 139.339993,
+   "name": "手打ちそば まかど",
+   "genre": "fast_food",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345122051",
+   "lat": 35.652578,
+   "lng": 139.342433,
+   "name": "焼肉さんが",
+   "genre": "restaurant",
+   "category": "焼肉",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345122244",
+   "lat": 35.653158,
+   "lng": 139.341451,
+   "name": "いち川食堂",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345122617",
+   "lat": 35.653439,
+   "lng": 139.340955,
+   "name": "居酒屋 紫",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345123047",
+   "lat": 35.6537269,
+   "lng": 139.338931,
+   "name": "吉野家",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345123093",
+   "lat": 35.6529012,
+   "lng": 139.3382492,
+   "name": "とんかつ大國",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345123748",
+   "lat": 35.6520057,
+   "lng": 139.3368441,
+   "name": "Kitchen ROCCO(キッチンロッコ)",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345125403",
+   "lat": 35.6525948,
+   "lng": 139.3334481,
+   "name": "ラーメン魁力屋",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": "https://shop.kairikiya.co.jp/stores/167"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345127297",
+   "lat": 35.6544722,
+   "lng": 139.3337174,
+   "name": "壱発ラーメン本店",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2388453953",
+   "lat": 35.65925,
+   "lng": 139.342682,
+   "name": "のみくい処 味里",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421570131",
+   "lat": 35.656164,
+   "lng": 139.308625,
+   "name": "Cafe ENLARGE",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421570342",
+   "lat": 35.656166,
+   "lng": 139.309197,
+   "name": "福屋",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421576510",
+   "lat": 35.65707,
+   "lng": 139.31175,
+   "name": "日高屋",
+   "genre": "fast_food / noodle",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421578833",
+   "lat": 35.656917,
+   "lng": 139.3122301,
+   "name": "じんそば",
+   "genre": "fast_food / noodle",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421581704",
+   "lat": 35.65717,
+   "lng": 139.311984,
+   "name": "NEWS BAL",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421582294",
+   "lat": 35.657053,
+   "lng": 139.312109,
+   "name": "金太郎",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421582461",
+   "lat": 35.657363,
+   "lng": 139.312349,
+   "name": "はなの舞",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421583376",
+   "lat": 35.657347,
+   "lng": 139.31273,
+   "name": "美豚",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421587117",
+   "lat": 35.6574391,
+   "lng": 139.3117943,
+   "name": "ホルモン焼肉 祭",
+   "genre": "restaurant",
+   "category": "焼肉",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421587424",
+   "lat": 35.6575218,
+   "lng": 139.3119098,
+   "name": "まんじまけろーに",
+   "genre": "restaurant / pasta",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421591929",
+   "lat": 35.6584606,
+   "lng": 139.3132035,
+   "name": "やきとり大吉",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421592151",
+   "lat": 35.6582692,
+   "lng": 139.3134835,
+   "name": "香港屋台料理",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421595464",
+   "lat": 35.659181,
+   "lng": 139.314705,
+   "name": "あかべこ",
+   "genre": "fast_food",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421624688",
+   "lat": 35.6572526,
+   "lng": 139.3400216,
+   "name": "沖縄料理ニライカナイしましま",
+   "genre": "pub / japanese;izakaya;okinawan",
+   "category": "居酒屋・バー",
+   "hours": "17:00-23:00",
+   "address": null,
+   "url": "https://niraikanaihachioujihonke.owst.jp"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421635082",
+   "lat": 35.6588511,
+   "lng": 139.3403865,
+   "name": "金山村",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2430037643",
+   "lat": 35.6576087,
+   "lng": 139.3425128,
+   "name": "ブラッスリー・バーゼル",
+   "genre": "cafe / cake",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2467520986",
+   "lat": 35.6581793,
+   "lng": 139.3382967,
+   "name": "中村金太郎",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2467525711",
+   "lat": 35.6588504,
+   "lng": 139.3377581,
+   "name": "満福棲",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2467556711",
+   "lat": 35.6539983,
+   "lng": 139.3393182,
+   "name": "CoCo壱番屋",
+   "genre": "restaurant / curry;japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2518587567",
+   "lat": 35.6586575,
+   "lng": 139.3135838,
+   "name": "三喜",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2552053700",
+   "lat": 35.6593184,
+   "lng": 139.3342535,
+   "name": "お好み焼き 夕やけ",
+   "genre": "restaurant / savory_pancakes",
+   "category": "カフェ",
+   "hours": "16:00-22:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2552074619",
+   "lat": 35.651575,
+   "lng": 139.3385933,
+   "name": "お好み焼き わらしべ",
+   "genre": "restaurant / savory_pancakes",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2560854229",
+   "lat": 35.6573504,
+   "lng": 139.3374282,
+   "name": "Sherlock Holmes",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2560854232",
+   "lat": 35.65931,
+   "lng": 139.3392268,
+   "name": "なか卯",
+   "genre": "fast_food / udon",
+   "category": "そば・うどん",
+   "hours": "24/7",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2560854235",
+   "lat": 35.6570475,
+   "lng": 139.3411833,
+   "name": "デニーズ",
+   "genre": "restaurant / western;japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2607604629",
+   "lat": 35.6596448,
+   "lng": 139.3376098,
+   "name": "坂福",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": "八王子市横山町610",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2607604632",
+   "lat": 35.660359,
+   "lng": 139.3383893,
+   "name": "煮干鰮ラーメン 圓",
+   "genre": "fast_food / noodle;ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2607611162",
+   "lat": 35.659143,
+   "lng": 139.3371074,
+   "name": "ザ・ガリバー (THE GULLIBER)",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2686090164",
+   "lat": 35.6571044,
+   "lng": 139.337361,
+   "name": "世界の山ちゃん 八王子店",
+   "genre": "restaurant / japanese;izakaya;chicken",
+   "category": "レストラン",
+   "hours": "17:00-00:15",
+   "address": null,
+   "url": "https://www.yamachan.co.jp/shop/tokyo/hatiouji.php"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2711766444",
+   "lat": 35.6562359,
+   "lng": 139.3131301,
+   "name": "松屋",
+   "genre": "fast_food / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2805811112",
+   "lat": 35.6606305,
+   "lng": 139.3358125,
+   "name": "つるつると蕎麦 小平",
+   "genre": "restaurant / noodle;soba",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2837776219",
+   "lat": 35.6576778,
+   "lng": 139.341352,
+   "name": "松屋",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": "24/7",
+   "address": "東京都八王子市東町一丁目120",
+   "url": "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000000342"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2837859752",
+   "lat": 35.6576915,
+   "lng": 139.3412745,
+   "name": "らあめん花月嵐",
+   "genre": "restaurant / noodle;ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2837859758",
+   "lat": 35.657782,
+   "lng": 139.3411275,
+   "name": "豚骨ラーメン 開王",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2837859759",
+   "lat": 35.6577024,
+   "lng": 139.3411845,
+   "name": "横浜家系ラーメン 八王子大和家",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": "11:00-02:00",
+   "address": null,
+   "url": "https://iekei-yamatoya.com/store/VAwJKRGH"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2924202601",
+   "lat": 35.6572221,
+   "lng": 139.3385672,
+   "name": "スターバックス",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-22:00",
+   "address": "東京都八王子市旭町91",
+   "url": "https://www.starbucks.co.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2924205101",
+   "lat": 35.65694,
+   "lng": 139.3409594,
+   "name": "魚民",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3098313039",
+   "lat": 35.6540853,
+   "lng": 139.3393277,
+   "name": "BUONO",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3235757461",
+   "lat": 35.6582947,
+   "lng": 139.3387737,
+   "name": "太陽讃歌",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": "11:30-15:00, 18:00-24:00",
+   "address": "東京都八王子市東町118",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3237386492",
+   "lat": 35.6554709,
+   "lng": 139.3145867,
+   "name": "ら～めん 熊八",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": "Mo-Sa 11:00-22:00; Su 11:00-24:30",
+   "address": "東京都八王子市散田町三丁目184",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3360960145",
+   "lat": 35.6314398,
+   "lng": 139.3283143,
+   "name": "マクドナルド",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": "08:00-22:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3360969011",
+   "lat": 35.6314847,
+   "lng": 139.3282145,
+   "name": "あづき",
+   "genre": "fast_food / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3369522201",
+   "lat": 35.6321447,
+   "lng": 139.3285992,
+   "name": "サイゼリヤ",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3480440435",
+   "lat": 35.6532921,
+   "lng": 139.3409265,
+   "name": "サティー SATHI",
+   "genre": "restaurant / indian",
+   "category": "レストラン",
+   "hours": "11:00-15:00;17:00-22:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3621239905",
+   "lat": 35.6562568,
+   "lng": 139.3390321,
+   "name": "スターバックス",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-22:00",
+   "address": "東京都八王子市旭町11",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3621337997",
+   "lat": 35.6546856,
+   "lng": 139.3379908,
+   "name": "スターバックス",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-22:00",
+   "address": "東京都八王子市子安町四丁目71",
+   "url": "https://www.starbucks.co.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3647010654",
+   "lat": 35.656993,
+   "lng": 139.3129827,
+   "name": "ドトールコーヒーショップ",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-21:00",
+   "address": "東京都八王子市千人町二丁目211",
+   "url": "https://www.doutor.co.jp/dcs/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3681654625",
+   "lat": 35.6576537,
+   "lng": 139.3367793,
+   "name": "カフェ・ベローチェ",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-23:00",
+   "address": "東京都八王子市三崎町48",
+   "url": "https://chatnoir-company.com/chatnoir/html/brand/brand_veloce.html"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3926608862",
+   "lat": 35.655996,
+   "lng": 139.312823,
+   "name": "デニーズ",
+   "genre": "restaurant / western;japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3926622958",
+   "lat": 35.654861,
+   "lng": 139.312256,
+   "name": "まるまる",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3934144932",
+   "lat": 35.6583757,
+   "lng": 139.3395827,
+   "name": "すき家",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3963826967",
+   "lat": 35.6592717,
+   "lng": 139.3379268,
+   "name": "五十番",
+   "genre": "fast_food / noodle;ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4007946783",
+   "lat": 35.6536737,
+   "lng": 139.3394931,
+   "name": "麺や樽座",
+   "genre": "restaurant / noodle;ramen",
+   "category": "ラーメン",
+   "hours": "Mo-Fr 11:30-14:30,17:30-24:00; Sa,Su,PH 11:00-24:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4146701296",
+   "lat": 35.6578098,
+   "lng": 139.3382204,
+   "name": "てんや",
+   "genre": "fast_food / fries",
+   "category": "ファストフード",
+   "hours": null,
+   "address": "八王子市東町121",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4201507789",
+   "lat": 35.659526,
+   "lng": 139.339782,
+   "name": "歌カフェ",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4206273194",
+   "lat": 35.6584397,
+   "lng": 139.3404063,
+   "name": "あじこや離れ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208329397",
+   "lat": 35.6343729,
+   "lng": 139.328264,
+   "name": "八扇　八王子みなみ野店",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208422191",
+   "lat": 35.6582544,
+   "lng": 139.3430099,
+   "name": "ミスタードーナツ",
+   "genre": "fast_food / donut",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208422194",
+   "lat": 35.6594057,
+   "lng": 139.343135,
+   "name": "ごん太",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208422392",
+   "lat": 35.6592997,
+   "lng": 139.342751,
+   "name": "エル・バレンシアーノ",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208426091",
+   "lat": 35.659405,
+   "lng": 139.343233,
+   "name": "雪花菜",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208428690",
+   "lat": 35.659405,
+   "lng": 139.343036,
+   "name": "東華飯店",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208464592",
+   "lat": 35.658877,
+   "lng": 139.343149,
+   "name": "明神町 うら田",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208464593",
+   "lat": 35.658892,
+   "lng": 139.34313,
+   "name": "Jazz&Cafe Bar Sophia",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208466642",
+   "lat": 35.6582624,
+   "lng": 139.3368453,
+   "name": "横浜家系ラーメン 王子家",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208466643",
+   "lat": 35.6583796,
+   "lng": 139.3368398,
+   "name": "やよい軒",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208466648",
+   "lat": 35.6590316,
+   "lng": 139.3357957,
+   "name": "カフェOVER",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208467789",
+   "lat": 35.658192,
+   "lng": 139.341262,
+   "name": "Gi Bar",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208535285",
+   "lat": 35.632282,
+   "lng": 139.3273013,
+   "name": "タリーズコーヒー",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4359884091",
+   "lat": 35.6599609,
+   "lng": 139.3393326,
+   "name": "いきなり！ステーキ",
+   "genre": "restaurant / steak_house",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4417194989",
+   "lat": 35.6581105,
+   "lng": 139.3131456,
+   "name": "キッチンオリジン",
+   "genre": "fast_food / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4511460991",
+   "lat": 35.6523949,
+   "lng": 139.3423634,
+   "name": "ドミノ・ピザ",
+   "genre": "fast_food / pizza",
+   "category": "ファストフード",
+   "hours": "Mo-Su 11:00-00:00",
+   "address": null,
+   "url": "https://www.dominos.jp/order/shop/search/detail/86907/?waad=3YPIaffn"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4562281093",
+   "lat": 35.6518509,
+   "lng": 139.34018,
+   "name": "タンタン",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": "Mo-Su 11:00-14:30",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4681265509",
+   "lat": 35.65959,
+   "lng": 139.33911,
+   "name": "関根精肉店",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4681265726",
+   "lat": 35.6539253,
+   "lng": 139.337557,
+   "name": "やまん家",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4681268095",
+   "lat": 35.6595565,
+   "lng": 139.340095,
+   "name": "千成",
+   "genre": "restaurant / sushi",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4681268109",
+   "lat": 35.6584809,
+   "lng": 139.3385647,
+   "name": "コメダ珈琲店",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": "Mo-Su 07:00-23:00",
+   "address": "東京都八王子市東町107",
+   "url": "https://www.komeda.co.jp/search/shopdetail.php?id=716"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4789458921",
+   "lat": 35.6592376,
+   "lng": 139.3379278,
+   "name": "bar slow",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": "19:00-31:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4789459408",
+   "lat": 35.6589608,
+   "lng": 139.3366327,
+   "name": "bar mols",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4931754722",
+   "lat": 35.6575523,
+   "lng": 139.3079626,
+   "name": "蕎麦 坐忘",
+   "genre": "restaurant",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5232385821",
+   "lat": 35.659029,
+   "lng": 139.334194,
+   "name": "小料理屋 利喜笑店",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5636520373",
+   "lat": 35.6531245,
+   "lng": 139.3331957,
+   "name": "中華そば えにし",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5636520380",
+   "lat": 35.6579085,
+   "lng": 139.3344469,
+   "name": "武蔵野うどんたまや",
+   "genre": "fast_food / udon",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5638957221",
+   "lat": 35.6565783,
+   "lng": 139.3385447,
+   "name": "富士そば",
+   "genre": "fast_food / soba",
+   "category": "そば・うどん",
+   "hours": "24/7",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6361772769",
+   "lat": 35.6553655,
+   "lng": 139.3145453,
+   "name": "にこみ居酒屋はせがわサン",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6392640437",
+   "lat": 35.6573286,
+   "lng": 139.3110032,
+   "name": "吾衛門",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6392643974",
+   "lat": 35.6573481,
+   "lng": 139.3110488,
+   "name": "奈央屋",
+   "genre": "restaurant / curry",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6475259804",
+   "lat": 35.6570291,
+   "lng": 139.3130216,
+   "name": "てんや",
+   "genre": "fast_food / fries",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6507396178",
+   "lat": 35.6349687,
+   "lng": 139.3305466,
+   "name": "おはしDining en",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6507396180",
+   "lat": 35.6350909,
+   "lng": 139.3305342,
+   "name": "CASSI",
+   "genre": "restaurant / pizza",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7016108281",
+   "lat": 35.6588456,
+   "lng": 139.3342481,
+   "name": "ふるさと",
+   "genre": "restaurant / korean",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7022631371",
+   "lat": 35.6555658,
+   "lng": 139.3440035,
+   "name": "はちの木",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7022631372",
+   "lat": 35.6556108,
+   "lng": 139.34393,
+   "name": "けいの家",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7022668199",
+   "lat": 35.6574897,
+   "lng": 139.3430395,
+   "name": "麺笑飯店",
+   "genre": "restaurant / chinese;ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7022687003",
+   "lat": 35.6558184,
+   "lng": 139.343629,
+   "name": "これく亭",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7331007192",
+   "lat": 35.6519929,
+   "lng": 139.337774,
+   "name": "らーめん れんげ",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7461213801",
+   "lat": 35.6555466,
+   "lng": 139.3386864,
+   "name": "ベックスコーヒーショップ",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7477312640",
+   "lat": 35.659514,
+   "lng": 139.3397776,
+   "name": "珈琲倶楽部 田",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": "https://www.coffeeclub-den.com/cafe/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7515398267",
+   "lat": 35.6313981,
+   "lng": 139.3302447,
+   "name": "すき家",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7515398268",
+   "lat": 35.6314437,
+   "lng": 139.3300929,
+   "name": "丸亀製麺",
+   "genre": "fast_food / noodle",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7525142791",
+   "lat": 35.6544518,
+   "lng": 139.3399291,
+   "name": "らあめん大安",
+   "genre": "fast_food / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7790403951",
+   "lat": 35.6309076,
+   "lng": 139.3265679,
+   "name": "穂科",
+   "genre": "restaurant / soba",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7806106581",
+   "lat": 35.6568443,
+   "lng": 139.3146279,
+   "name": "洋食おがわ",
+   "genre": "restaurant / western",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7841901670",
+   "lat": 35.6311807,
+   "lng": 139.3323861,
+   "name": "さんじ庵",
+   "genre": "restaurant / japanese;noodle",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8289993471",
+   "lat": 35.6568918,
+   "lng": 139.3140728,
+   "name": "Twins crepe",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": "Mo-Sa 13:00-17:00",
+   "address": "東京都八王子市台町四丁目445",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8289993472",
+   "lat": 35.6571154,
+   "lng": 139.3138674,
+   "name": "CoCo壱番屋",
+   "genre": "restaurant / curry;japanese",
+   "category": "レストラン",
+   "hours": "Mo-Su 11:00-22:00",
+   "address": "東京都八王子市台町四丁目4410",
+   "url": "https://tenpo.ichibanya.co.jp/map/2070"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8552175136",
+   "lat": 35.6558213,
+   "lng": 139.3140502,
+   "name": "金山村",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764728966",
+   "lat": 35.6534621,
+   "lng": 139.3405595,
+   "name": "LAMP COFFEE",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764739376",
+   "lat": 35.6536371,
+   "lng": 139.3397883,
+   "name": "なんくるないさ～ 八王子",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": "16:00-21:00 \"星期二\"",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764754273",
+   "lat": 35.653902,
+   "lng": 139.3395956,
+   "name": "ぶたにぼちゃあや",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764754274",
+   "lat": 35.6533805,
+   "lng": 139.3397454,
+   "name": "Music BAR TWIST",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": "We-Su 19:00-23:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764754275",
+   "lat": 35.6531247,
+   "lng": 139.3398333,
+   "name": "ら～めん いち",
+   "genre": "restaurant",
+   "category": "ラーメン",
+   "hours": "11:00-19:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764754276",
+   "lat": 35.6530097,
+   "lng": 139.3398487,
+   "name": "スパイスカリイ パライソ",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": "11:00-15:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8764754277",
+   "lat": 35.6530545,
+   "lng": 139.33972,
+   "name": "創作家庭料理 はな",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": "17:00-23:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8857424542",
+   "lat": 35.6583514,
+   "lng": 139.3376713,
+   "name": "秋吉",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": "東京都八王子市中町218",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8989217896",
+   "lat": 35.6529546,
+   "lng": 139.3382492,
+   "name": "ばんぶう",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8989272625",
+   "lat": 35.6556018,
+   "lng": 139.333972,
+   "name": "Soul Grill",
+   "genre": "restaurant / burger;sandwich;chicken",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": "https://www.soulgrill.tokyo/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9501931688",
+   "lat": 35.6576847,
+   "lng": 139.3411159,
+   "name": "ラーメン花木流味噌",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": "Mo-Fr 11:00-26:00; PH 11:00-23:00",
+   "address": "東京都八王子市東町1-2",
+   "url": "https://hanakiryumiso.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9501931689",
+   "lat": 35.6576901,
+   "lng": 139.3410562,
+   "name": "中華そば専門店八王子らーめんよしだ",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9501931690",
+   "lat": 35.6576964,
+   "lng": 139.3410135,
+   "name": "長浜ラーメン",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9501931691",
+   "lat": 35.6579334,
+   "lng": 139.3407942,
+   "name": "ぎょうざの満洲",
+   "genre": "restaurant / chinese;gyoza",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9501931692",
+   "lat": 35.6576986,
+   "lng": 139.3409136,
+   "name": "かつや",
+   "genre": "fast_food / tonkatsu",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": "https://shop.arclandservice.co.jp/ae-shop/spot/detail?code=881"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910157",
+   "lat": 35.6580486,
+   "lng": 139.3377913,
+   "name": "天下一品",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910158",
+   "lat": 35.6576603,
+   "lng": 139.3371124,
+   "name": "ラーメン 八王子 田田",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910160",
+   "lat": 35.6579249,
+   "lng": 139.3367009,
+   "name": "スシロー",
+   "genre": "fast_food / sushi",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910162",
+   "lat": 35.658826,
+   "lng": 139.3368679,
+   "name": "オリジン弁当",
+   "genre": "fast_food / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910174",
+   "lat": 35.6581019,
+   "lng": 139.3367329,
+   "name": "Pepper Lunch",
+   "genre": "fast_food / teppanyaki",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9502910175",
+   "lat": 35.6593223,
+   "lng": 139.3345075,
+   "name": "ガラク",
+   "genre": "restaurant / curry",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9517052877",
+   "lat": 35.659381,
+   "lng": 139.3379403,
+   "name": "ビートスイートクレープ",
+   "genre": "cafe / crepe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9517860971",
+   "lat": 35.6581409,
+   "lng": 139.3385181,
+   "name": "酒蔵一平",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9556786032",
+   "lat": 35.660605,
+   "lng": 139.3375529,
+   "name": "グリル エスエム",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9556786056",
+   "lat": 35.6604119,
+   "lng": 139.3406725,
+   "name": "カフェ アンリ・マティス",
+   "genre": "cafe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9556786057",
+   "lat": 35.6604133,
+   "lng": 139.3406176,
+   "name": "￥500バーグ食堂",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9556786059",
+   "lat": 35.6597417,
+   "lng": 139.3419331,
+   "name": "麺笑 巧真",
+   "genre": "restaurant / noodle;ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9635509013",
+   "lat": 35.6312224,
+   "lng": 139.325721,
+   "name": "ことり亭",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": "https://kotoritei.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9759540043",
+   "lat": 35.6577987,
+   "lng": 139.3144298,
+   "name": "びんびん",
+   "genre": "restaurant / noodle",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9981220465",
+   "lat": 35.6583305,
+   "lng": 139.315288,
+   "name": "こうじや八王子",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10152126274",
+   "lat": 35.6571112,
+   "lng": 139.3411539,
+   "name": "丸亀製麺",
+   "genre": "fast_food / udon",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10152126276",
+   "lat": 35.6577285,
+   "lng": 139.3403197,
+   "name": "肉汁餃子のダンダダン",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10152126278",
+   "lat": 35.6571767,
+   "lng": 139.3387845,
+   "name": "クリスピー・クリーム・ドーナツ",
+   "genre": "fast_food / donut",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10152126283",
+   "lat": 35.6575322,
+   "lng": 139.338674,
+   "name": "大戸屋",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10152126284",
+   "lat": 35.6574321,
+   "lng": 139.3386601,
+   "name": "サイゼリヤ",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10157589388",
+   "lat": 35.6594506,
+   "lng": 139.3392458,
+   "name": "クレープ Dombrako",
+   "genre": "cafe / crepe",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10253429847",
+   "lat": 35.6577548,
+   "lng": 139.3131045,
+   "name": "Girl's & DartsBar IGNIS",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": "Mo-Su 20:00-29:00",
+   "address": "東京都八王子市千人町二丁目38",
+   "url": "https://www.pokepara.jp/tokyo/m110/a10146/shop14597/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10253567838",
+   "lat": 35.6590749,
+   "lng": 139.3354205,
+   "name": "びんびん亭 ユーロード店",
+   "genre": "restaurant / noodle",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10253629631",
+   "lat": 35.6584503,
+   "lng": 139.3142277,
+   "name": "かいゆう",
+   "genre": "restaurant / noodle",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10253795687",
+   "lat": 35.6578982,
+   "lng": 139.3352835,
+   "name": "ラーンナー",
+   "genre": "restaurant / thai",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10254808961",
+   "lat": 35.6583254,
+   "lng": 139.3143289,
+   "name": "スナック 優",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255412228",
+   "lat": 35.6576878,
+   "lng": 139.3413644,
+   "name": "PiaPia",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255449047",
+   "lat": 35.6577156,
+   "lng": 139.3418743,
+   "name": "東京油組総本店 八王子店",
+   "genre": "restaurant / noodle",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255471148",
+   "lat": 35.6544633,
+   "lng": 139.3398605,
+   "name": "7th Room",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255532155",
+   "lat": 35.6584026,
+   "lng": 139.3427592,
+   "name": "松のや",
+   "genre": "fast_food / tonkatsu",
+   "category": "レストラン",
+   "hours": "Mo-Su,PH 05:00-14:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255615490",
+   "lat": 35.6577378,
+   "lng": 139.3400258,
+   "name": "ステーキ定食 松牛 八王子店",
+   "genre": "restaurant / steak_house",
+   "category": "カフェ",
+   "hours": "11:00-23:30",
+   "address": "東京都八王子市東町61",
+   "url": "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000001559"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255627226",
+   "lat": 35.6578791,
+   "lng": 139.3422151,
+   "name": "らーめん 尾又家",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": "Mo-Su 11:00-24:00",
+   "address": "東京都八王子市明神町4丁目7-2内藤落合ビル 1F",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10255653350",
+   "lat": 35.6578167,
+   "lng": 139.342022,
+   "name": "てけてけ",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10257716417",
+   "lat": 35.6575325,
+   "lng": 139.313396,
+   "name": "バーガーキング",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259384893",
+   "lat": 35.6579001,
+   "lng": 139.3346942,
+   "name": "Japanize BAR 和助",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259393798",
+   "lat": 35.6571342,
+   "lng": 139.3354317,
+   "name": "お茶屋Bar Ricca",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": "東京都八王子市三崎町57",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259416146",
+   "lat": 35.6578967,
+   "lng": 139.3348428,
+   "name": "酒処 かかし",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259416147",
+   "lat": 35.6578858,
+   "lng": 139.3349146,
+   "name": "ラーメン花",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259416148",
+   "lat": 35.6578819,
+   "lng": 139.3350119,
+   "name": "The queen bee",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259556144",
+   "lat": 35.6572084,
+   "lng": 139.3351815,
+   "name": "若どり 鈴",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259645308",
+   "lat": 35.6571404,
+   "lng": 139.336093,
+   "name": "餃子会館",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259680292",
+   "lat": 35.6573935,
+   "lng": 139.3365952,
+   "name": "神龍",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259680928",
+   "lat": 35.6572255,
+   "lng": 139.3364392,
+   "name": "や台ずし",
+   "genre": "restaurant / sushi",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259680929",
+   "lat": 35.6573153,
+   "lng": 139.3365922,
+   "name": "やまかし",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259681409",
+   "lat": 35.6571446,
+   "lng": 139.3360296,
+   "name": "龍神",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259698530",
+   "lat": 35.6573067,
+   "lng": 139.3364271,
+   "name": "鉄板料理 かわむら",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": "11:30-15:00,17:00-22:00",
+   "address": "東京都八王子市三崎町522",
+   "url": "https://teppankawamura.gorp.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259729116",
+   "lat": 35.6573891,
+   "lng": 139.3368129,
+   "name": "板長",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259729118",
+   "lat": 35.6573775,
+   "lng": 139.3370123,
+   "name": "ビストロパンダ",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10259923316",
+   "lat": 35.6572595,
+   "lng": 139.3371121,
+   "name": "やじきた道中",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": "東京都八王子市三崎町311",
+   "url": "https://www.yajikitadochu.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10260130888",
+   "lat": 35.6570875,
+   "lng": 139.3380466,
+   "name": "ルノアール",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": "東京都八王子市旭町71",
+   "url": "https://www.ginza-renoir.co.jp/shopsearch/shops/view/32"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10260806495",
+   "lat": 35.6591573,
+   "lng": 139.3353192,
+   "name": "Girls Bar BLESS",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": "東京都八王子市横山町112",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265630924",
+   "lat": 35.6588749,
+   "lng": 139.3345824,
+   "name": "まるたつ",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265630925",
+   "lat": 35.6587383,
+   "lng": 139.3345612,
+   "name": "旬 落合",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265677908",
+   "lat": 35.6583811,
+   "lng": 139.3352708,
+   "name": "居酒屋 勝っちゃん",
+   "genre": "restaurant",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265686100",
+   "lat": 35.6584323,
+   "lng": 139.3359324,
+   "name": "マショマショ",
+   "genre": "restaurant / korean",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265686342",
+   "lat": 35.658531,
+   "lng": 139.3357645,
+   "name": "らーめん愉悦処 鏡花 八王子想庵",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": "Mo-Su 11:00-15:00,17:00-20:00",
+   "address": "東京都八王子市中町79",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10265760209",
+   "lat": 35.6583856,
+   "lng": 139.3352167,
+   "name": "アジアン居酒屋 Soi J",
+   "genre": "restaurant / asian",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271555042",
+   "lat": 35.6576562,
+   "lng": 139.3368955,
+   "name": "牛繁",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271555043",
+   "lat": 35.6574873,
+   "lng": 139.3374192,
+   "name": "焼売のジョー 八王子店",
+   "genre": "restaurant / chinese",
+   "category": "レストラン",
+   "hours": "Mo-Fr 17:00-04:00; Sa,Su,PH 12:00-04:00",
+   "address": null,
+   "url": "https://www.shumainojo.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271630228",
+   "lat": 35.6582329,
+   "lng": 139.3361308,
+   "name": "CONA 八王子店",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": "Mo-Su 11:30-15:00,18:00-29:00",
+   "address": "東京都八王子市中町611",
+   "url": "https://gep2402.gorp.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271689149",
+   "lat": 35.6581034,
+   "lng": 139.3344762,
+   "name": "海鮮居酒屋 やっちゃん",
+   "genre": "restaurant / japanese",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271717091",
+   "lat": 35.6585903,
+   "lng": 139.3344425,
+   "name": "スナック RCM",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271733045",
+   "lat": 35.658651,
+   "lng": 139.3345485,
+   "name": "Lucky",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271733046",
+   "lat": 35.6586101,
+   "lng": 139.334543,
+   "name": "韓国パブ 善",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271733047",
+   "lat": 35.658561,
+   "lng": 139.3345438,
+   "name": "居酒屋ビーンズ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10271733048",
+   "lat": 35.6585367,
+   "lng": 139.334543,
+   "name": "1LDK",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10284702896",
+   "lat": 35.6576962,
+   "lng": 139.3354232,
+   "name": "北海道らーめん 味源 八王子店",
+   "genre": "restaurant / noodle",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10554074172",
+   "lat": 35.6572919,
+   "lng": 139.3129302,
+   "name": "吉野家",
+   "genre": "fast_food / beef_bowl",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10554074173",
+   "lat": 35.6573241,
+   "lng": 139.312999,
+   "name": "マクドナルド",
+   "genre": "fast_food / burger",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10555875731",
+   "lat": 35.6577202,
+   "lng": 139.3137909,
+   "name": "ネパール家庭料理 サクンタラ",
+   "genre": "restaurant / nepalese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10925768175",
+   "lat": 35.6542326,
+   "lng": 139.3377776,
+   "name": "はま寿司",
+   "genre": "fast_food / sushi",
+   "category": "レストラン",
+   "hours": "Su-Sa 10:00-23:00",
+   "address": "東京都八王子市子安町四丁目71",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11494057332",
+   "lat": 35.6555171,
+   "lng": 139.3349652,
+   "name": "ビストロ デ トロワ",
+   "genre": "restaurant / french",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296312",
+   "lat": 35.658406,
+   "lng": 139.3347501,
+   "name": "100圓ラーメン",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296313",
+   "lat": 35.6583683,
+   "lng": 139.3346008,
+   "name": "八王子ブロッサム",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296314",
+   "lat": 35.6583779,
+   "lng": 139.3345435,
+   "name": "炭火焼き らくざ",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296316",
+   "lat": 35.6583353,
+   "lng": 139.3346799,
+   "name": "Izun",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296324",
+   "lat": 35.6580633,
+   "lng": 139.3348571,
+   "name": "Pun Ariza Night",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11628296328",
+   "lat": 35.6584894,
+   "lng": 139.3353614,
+   "name": "アグー豚しゃぶ 琉",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11662026467",
+   "lat": 35.6578357,
+   "lng": 139.3377712,
+   "name": "一平",
+   "genre": "restaurant / noodle;chinese",
+   "category": "レストラン",
+   "hours": "11:00-24:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11686411540",
+   "lat": 35.6539576,
+   "lng": 139.3397701,
+   "name": "やきとり小太郎",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11686411541",
+   "lat": 35.6592961,
+   "lng": 139.3427774,
+   "name": "創作居酒屋 ふじ野",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11736497782",
+   "lat": 35.6571316,
+   "lng": 139.3366814,
+   "name": "Restaurant&BAR MJ",
+   "genre": "restaurant / african",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/12779731201",
+   "lat": 35.6589448,
+   "lng": 139.3358446,
+   "name": "クラフト ビール カフェ プロースト",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": "https://craftbeerprost.hatenablog.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/12804073812",
+   "lat": 35.6549717,
+   "lng": 139.314128,
+   "name": "248KITCHEN",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/13062539159",
+   "lat": 35.6317746,
+   "lng": 139.3314958,
+   "name": "けいの家",
+   "genre": "pub",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/13108052176",
+   "lat": 35.6569871,
+   "lng": 139.3145289,
+   "name": "牡蠣バルイタリー 西八王子",
+   "genre": "restaurant / italian",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/13108052177",
+   "lat": 35.6569759,
+   "lng": 139.3145011,
+   "name": "Ototo Dining Bou",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/13108052178",
+   "lat": 35.6580742,
+   "lng": 139.3135655,
+   "name": "かわ野",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/13108124195",
+   "lat": 35.6566057,
+   "lng": 139.3138581,
+   "name": "や台ずし",
+   "genre": "restaurant / sushi",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14505875508",
+   "lat": 35.657993,
+   "lng": 139.3423792,
+   "name": "コメダ珈琲店",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14505875509",
+   "lat": 35.6579379,
+   "lng": 139.3423494,
+   "name": "カフェ・ベローチェ",
+   "genre": "cafe / coffee_shop",
+   "category": "カフェ",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14505875511",
+   "lat": 35.6565614,
+   "lng": 139.3385377,
+   "name": "ゴーゴーカレー",
+   "genre": "fast_food / curry",
+   "category": "ファストフード",
+   "hours": "10:55-21:55",
+   "address": null,
+   "url": "https://shop.gogocurry.com/stores/63"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506649876",
+   "lat": 35.6590693,
+   "lng": 139.3371836,
+   "name": "ビリー・ザ・キッド 八王子店",
+   "genre": "restaurant / steak_house",
+   "category": "カフェ",
+   "hours": "We-Su 18:00-03:00; Mo,Tu off",
+   "address": null,
+   "url": "https://billy-the-kid.co.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506649877",
+   "lat": 35.6595001,
+   "lng": 139.3379557,
+   "name": "Kuta Bali Cafe Hachioji",
+   "genre": "restaurant / indonesian;asian",
+   "category": "レストラン",
+   "hours": "11:00-22:30",
+   "address": null,
+   "url": "https://kutabalicafe.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506649878",
+   "lat": 35.6601517,
+   "lng": 139.3422157,
+   "name": "自家製パンとビストロ クルヴェット",
+   "genre": "restaurant / french;bakery;curry;italian",
+   "category": "レストラン",
+   "hours": "We-Fr 11:00-18:00; Sa 11:00-22:00; Su 12:00-22:00; Mo,Tu off",
+   "address": null,
+   "url": "https://www.instagram.com/crevette_bread/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506649881",
+   "lat": 35.6579654,
+   "lng": 139.341203,
+   "name": "武州しこめん",
+   "genre": "restaurant / udon;soba",
+   "category": "そば・うどん",
+   "hours": "Mo-Sa 11:30-21:30; Su off",
+   "address": null,
+   "url": "http://www.shicomen.com/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506649882",
+   "lat": 35.6577751,
+   "lng": 139.3337437,
+   "name": "横浜家系 まるに家",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": "Mo-Sa 11:00-15:00,18:00-21:00; Su off",
+   "address": null,
+   "url": "https://x.com/maruniya4"
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/14506819341",
+   "lat": 35.6548116,
+   "lng": 139.3442578,
+   "name": "弘富",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": "Mo-Sa 11:00-16:00; Su off",
+   "address": null,
+   "url": "https://x.com/ramen_hirotomi"
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/339863328",
+   "lat": 35.6570838,
+   "lng": 139.337317,
+   "name": "BILASHI ビラシ",
+   "genre": "restaurant / indian",
+   "category": "レストラン",
+   "hours": "11:00-24:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/592589287",
+   "lat": 35.6566084,
+   "lng": 139.3131107,
+   "name": "サンドイッチハウスメルヘン",
+   "genre": "cafe / sandwich",
+   "category": "カフェ",
+   "hours": "Mo-Su 08:00-22:00",
+   "address": "東京都八王子市台町四丁目4813",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/689149028",
+   "lat": 35.6553863,
+   "lng": 139.3080696,
+   "name": "山泉",
+   "genre": "restaurant / soba",
+   "category": "そば・うどん",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/693124152",
+   "lat": 35.6337845,
+   "lng": 139.3301948,
+   "name": "デニーズ",
+   "genre": "restaurant / western;japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/750353238",
+   "lat": 35.6581055,
+   "lng": 139.3351365,
+   "name": "焼肉 黒9゛",
+   "genre": "restaurant / japanese",
+   "category": "焼肉",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/803426565",
+   "lat": 35.6318623,
+   "lng": 139.3292868,
+   "name": "くら寿司",
+   "genre": "fast_food / sushi",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/806111140",
+   "lat": 35.630917,
+   "lng": 139.337573,
+   "name": "小川流",
+   "genre": "fast_food / noodle;ramen",
+   "category": "ラーメン",
+   "hours": "11:00-23:00",
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/848442693",
+   "lat": 35.6531776,
+   "lng": 139.341009,
+   "name": "元祖敏々亭　びんびん本店",
+   "genre": "restaurant / ramen",
+   "category": "ラーメン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/973551458",
+   "lat": 35.6551485,
+   "lng": 139.314594,
+   "name": "豚珍汗食堂",
+   "genre": "restaurant",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/973551991",
+   "lat": 35.6552487,
+   "lng": 139.3146092,
+   "name": "鹿児島の女 ユミ子",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121041802",
+   "lat": 35.658244,
+   "lng": 139.3141075,
+   "name": "西八焼肉",
+   "genre": "restaurant / japanese",
+   "category": "焼肉",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121045474",
+   "lat": 35.6589969,
+   "lng": 139.3134078,
+   "name": "ドミノ・ピザ",
+   "genre": "fast_food / pizza",
+   "category": "ファストフード",
+   "hours": null,
+   "address": "東京都八王子市千人町二丁目421",
+   "url": "https://www.dominos.jp/store/87462"
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121233301",
+   "lat": 35.6583672,
+   "lng": 139.3353525,
+   "name": "バー らんぷ亭",
+   "genre": "bar",
+   "category": "居酒屋・バー",
+   "hours": null,
+   "address": "東京都八王子市中町1010",
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121452230",
+   "lat": 35.6590286,
+   "lng": 139.3150428,
+   "name": "ケンタッキーフライドチキン",
+   "genre": "fast_food / chicken",
+   "category": "ファストフード",
+   "hours": "Mo-Fr 10:00-22:00; Sa-Su,PH 09:00-22:00",
+   "address": "東京都八王子市千人町一丁目1117",
+   "url": "https://www.kfc.co.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121869098",
+   "lat": 35.6585289,
+   "lng": 139.3349887,
+   "name": "月の島",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": "Mo-Sa 17:00-23:00",
+   "address": "東京都八王子市中町93",
+   "url": "https://tsukinoshima.hungry.jp/"
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1122136809",
+   "lat": 35.6589976,
+   "lng": 139.3342649,
+   "name": "小料理 かづさや",
+   "genre": "restaurant / japanese",
+   "category": "レストラン",
+   "hours": null,
+   "address": null,
+   "url": null
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1122143093",
+   "lat": 35.6585948,
+   "lng": 139.3356769,
+   "name": "アブドゥさんのごはん",
+   "genre": "fast_food / kebab",
+   "category": "ファストフード",
+   "hours": null,
+   "address": null,
+   "url": null
+  }
+ ],
+ "facilities": [
+  {
+   "source": "osm",
+   "sourceId": "node/1420779477",
+   "lat": 35.659367,
+   "lng": 139.308112,
+   "name": "市立第五小学校",
+   "category": "学校",
+   "address": "東京都八王子市千人町3-7-7",
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1420785274",
+   "lat": 35.6562315,
+   "lng": 139.342706,
+   "name": "東京都主税局 八王子都税事務所",
+   "category": "公共施設",
+   "address": null,
+   "tags": {
+    "office": "government",
+    "government": "tax"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1420785358",
+   "lat": 35.6563141,
+   "lng": 139.3426802,
+   "name": "東京都建設局 南多摩西部建設事務所",
+   "category": "公共施設",
+   "address": null,
+   "tags": {
+    "office": "government",
+    "government": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1420799073",
+   "lat": 35.65459,
+   "lng": 139.317194,
+   "name": "東京都立八王子拓真高等学校",
+   "category": "学校",
+   "address": "東京都八王子市台町3-25-1",
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1649229586",
+   "lat": 35.6587175,
+   "lng": 139.3382801,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市東町136",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/1649229708",
+   "lat": 35.6590284,
+   "lng": 139.3371192,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2031632995",
+   "lat": 35.6582636,
+   "lng": 139.3437027,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市明神町二丁目269",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2062618320",
+   "lat": 35.6594101,
+   "lng": 139.3427878,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138478204",
+   "lat": 35.653153,
+   "lng": 139.3169893,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市散田町一丁目1610",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138555878",
+   "lat": 35.6554312,
+   "lng": 139.3351426,
+   "name": "市川不動産",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2138602921",
+   "lat": 35.655067,
+   "lng": 139.336841,
+   "name": "株式会社ケイユー",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139789989",
+   "lat": 35.6571855,
+   "lng": 139.3378957,
+   "name": "エイブル",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139790664",
+   "lat": 35.6572364,
+   "lng": 139.3377802,
+   "name": "Minimini 八王子店",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2139796733",
+   "lat": 35.6606749,
+   "lng": 139.338983,
+   "name": "三木証券",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "financial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2152778778",
+   "lat": 35.6584247,
+   "lng": 139.3427644,
+   "name": "mini mini",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2204427107",
+   "lat": 35.6550928,
+   "lng": 139.3075289,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2299146996",
+   "lat": 35.6557528,
+   "lng": 139.3448262,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市明神町三丁目313",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2299206851",
+   "lat": 35.6538058,
+   "lng": 139.3383285,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119226",
+   "lat": 35.6542623,
+   "lng": 139.3379217,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市子安町四丁目71",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119408",
+   "lat": 35.6535963,
+   "lng": 139.3383072,
+   "name": null,
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345119409",
+   "lat": 35.6532103,
+   "lng": 139.3382201,
+   "name": null,
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2345121985",
+   "lat": 35.652043,
+   "lng": 139.342951,
+   "name": "メイプル不動産販売",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2388453847",
+   "lat": 35.6593163,
+   "lng": 139.3427197,
+   "name": "タウンハウジング",
+   "category": "オフィス",
+   "address": "東京都八王子市明神町4丁目2-10",
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2421580431",
+   "lat": 35.656929,
+   "lng": 139.311418,
+   "name": "ミキハウジング",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/2467520298",
+   "lat": 35.6577969,
+   "lng": 139.3385321,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3098312867",
+   "lat": 35.6544596,
+   "lng": 139.3392896,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市旭町118",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3476007107",
+   "lat": 35.6558032,
+   "lng": 139.3389503,
+   "name": "NewDays",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3476052209",
+   "lat": 35.6612125,
+   "lng": 139.3393568,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市元横町二丁目19",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3476055036",
+   "lat": 35.6569147,
+   "lng": 139.3375928,
+   "name": "ヤマザキショップ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3476055047",
+   "lat": 35.6572438,
+   "lng": 139.3378108,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市旭町79",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3582174593",
+   "lat": 35.6546508,
+   "lng": 139.338927,
+   "name": "ビックカメラ",
+   "category": "商業施設",
+   "address": "東京都八王子市旭町1丁目17",
+   "tags": {
+    "shop": "electronics"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3657600723",
+   "lat": 35.654141,
+   "lng": 139.3344368,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市万町202",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3853964840",
+   "lat": 35.6571379,
+   "lng": 139.3412589,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市旭町132",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3858008233",
+   "lat": 35.6560519,
+   "lng": 139.3133704,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市台町四丁目47",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/3926622864",
+   "lat": 35.6560287,
+   "lng": 139.3123417,
+   "name": "ミニストップ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208422593",
+   "lat": 35.6584009,
+   "lng": 139.3423678,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208422594",
+   "lat": 35.6581759,
+   "lng": 139.3395741,
+   "name": "岡三証券 八王子支店",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "financial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208466652",
+   "lat": 35.6599723,
+   "lng": 139.3371886,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4208572904",
+   "lat": 35.6304828,
+   "lng": 139.3242685,
+   "name": "アースサポート八王子みなみ野",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/4516478489",
+   "lat": 35.6569201,
+   "lng": 139.3407785,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5586356079",
+   "lat": 35.6547018,
+   "lng": 139.3374515,
+   "name": "スーパーアルプス",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5621193439",
+   "lat": 35.6341901,
+   "lng": 139.3242594,
+   "name": "ウイニングショットインドアテニススクール八王子校",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5623517033",
+   "lat": 35.6328577,
+   "lng": 139.3290064,
+   "name": "大新東株式会社",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5623517034",
+   "lat": 35.6328169,
+   "lng": 139.3290046,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5623517041",
+   "lat": 35.6336387,
+   "lng": 139.330567,
+   "name": "ITTO個別指導学院 八王子みなみ野校",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5694259127",
+   "lat": 35.6581545,
+   "lng": 139.3435207,
+   "name": "八王子ひまわり法律事務所",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "lawyer"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5694311386",
+   "lat": 35.6570195,
+   "lng": 139.3430717,
+   "name": "(株)エイト",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5694311387",
+   "lat": 35.6572584,
+   "lng": 139.3431951,
+   "name": "(株)エイト",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/5694326331",
+   "lat": 35.6575915,
+   "lng": 139.3421229,
+   "name": "エイトホーム",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6172824801",
+   "lat": 35.6550263,
+   "lng": 139.3381448,
+   "name": "八王子オーパ",
+   "category": "商業施設",
+   "address": "東京都八王子市旭町1-12",
+   "tags": {
+    "shop": "mall"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/6475030979",
+   "lat": 35.6583096,
+   "lng": 139.3431943,
+   "name": "ローソン",
+   "category": "商業施設",
+   "address": "東京都八王子市",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7022668186",
+   "lat": 35.6574066,
+   "lng": 139.3436357,
+   "name": "グルメシティ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7271776206",
+   "lat": 35.6594109,
+   "lng": 139.3387055,
+   "name": "イオンフードスタイル 八王子店",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/7515398266",
+   "lat": 35.6313393,
+   "lng": 139.3304292,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8306177238",
+   "lat": 35.6568279,
+   "lng": 139.3143701,
+   "name": "八王子保育専門学院",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "college"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8419796715",
+   "lat": 35.6568395,
+   "lng": 139.3116772,
+   "name": "ローソン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8534891147",
+   "lat": 35.6567945,
+   "lng": 139.3141715,
+   "name": "ローソン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/8539598408",
+   "lat": 35.6563126,
+   "lng": 139.3399762,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9392014514",
+   "lat": 35.6586537,
+   "lng": 139.3117798,
+   "name": "ローソン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9517860964",
+   "lat": 35.6582201,
+   "lng": 139.3366241,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9740846727",
+   "lat": 35.6315979,
+   "lng": 139.3278725,
+   "name": "スーパー三和",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/9981220446",
+   "lat": 35.6549188,
+   "lng": 139.3131044,
+   "name": "スーパーアルプス",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10053678827",
+   "lat": 35.6571077,
+   "lng": 139.3365749,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10055316439",
+   "lat": 35.6566644,
+   "lng": 139.3381464,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10055316440",
+   "lat": 35.6584282,
+   "lng": 139.3391076,
+   "name": "ローソン",
+   "category": "商業施設",
+   "address": "東京都八王子市東町910",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10106540746",
+   "lat": 35.6565577,
+   "lng": 139.3421886,
+   "name": "八王子市保健所",
+   "category": "公共施設",
+   "address": null,
+   "tags": {
+    "office": "government",
+    "government": "healthcare"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10106540747",
+   "lat": 35.6564149,
+   "lng": 139.3425292,
+   "name": "東京都八王子合同庁舎",
+   "category": "公共施設",
+   "address": null,
+   "tags": {
+    "office": "government",
+    "government": "office"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10113431418",
+   "lat": 35.6591287,
+   "lng": 139.3352038,
+   "name": "ローソンストア100",
+   "category": "商業施設",
+   "address": "東京都八王子市横山町112",
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10253555151",
+   "lat": 35.6579173,
+   "lng": 139.3356001,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/10554074167",
+   "lat": 35.657038,
+   "lng": 139.3124826,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11106682501",
+   "lat": 35.6543054,
+   "lng": 139.3403248,
+   "name": "国際電子会計専門学校",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "college"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11660609102",
+   "lat": 35.6591149,
+   "lng": 139.3392016,
+   "name": "アパマンショップ",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11662026466",
+   "lat": 35.6579386,
+   "lng": 139.3375881,
+   "name": "ハウスコム",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/11679492829",
+   "lat": 35.6566644,
+   "lng": 139.3107329,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "node/12025581816",
+   "lat": 35.6580713,
+   "lng": 139.3391266,
+   "name": "SoloTime 八王子",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "coworking"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/93076793",
+   "lat": 35.6306949,
+   "lng": 139.3293687,
+   "name": "アクロスモール八王子みなみ野",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "mall",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/93076795",
+   "lat": 35.6313066,
+   "lng": 139.3278095,
+   "name": "Mioみなみ野ショッピングセンター",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "mall",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/139810401",
+   "lat": 35.6324986,
+   "lng": 139.327289,
+   "name": "蔦谷書店",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "books",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/139810403",
+   "lat": 35.632213,
+   "lng": 139.3286587,
+   "name": "Frespo",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/152095293",
+   "lat": 35.6579745,
+   "lng": 139.3396651,
+   "name": "ヨドバシカメラ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "electronics",
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/279553600",
+   "lat": 35.6578938,
+   "lng": 139.3421563,
+   "name": "内藤落合ビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市明神町4丁目7-2",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/279553611",
+   "lat": 35.6577494,
+   "lng": 139.3402342,
+   "name": "八王子KSビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/339863316",
+   "lat": 35.657508,
+   "lng": 139.3370931,
+   "name": "三崎町ランドビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/339863325",
+   "lat": 35.6564298,
+   "lng": 139.3378608,
+   "name": "八王子ツインタワーB館",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/339863340",
+   "lat": 35.6572319,
+   "lng": 139.3371351,
+   "name": "今成ビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/339863353",
+   "lat": 35.6563713,
+   "lng": 139.3384631,
+   "name": "八王子ツインタワーA館",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/348505302",
+   "lat": 35.6558178,
+   "lng": 139.3355605,
+   "name": "JR東日本八王子支社",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/352425496",
+   "lat": 35.6578122,
+   "lng": 139.3399208,
+   "name": "ヨドバシカメラ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "electronics",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/382502739",
+   "lat": 35.6591333,
+   "lng": 139.30831,
+   "name": null,
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/382869241",
+   "lat": 35.654567,
+   "lng": 139.3173954,
+   "name": "都立八王子拓真高等学校",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "school"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/382974970",
+   "lat": 35.6517942,
+   "lng": 139.3384395,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": "東京都八王子市子安町三丁目612",
+   "tags": {
+    "shop": "convenience",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/419665170",
+   "lat": 35.65938,
+   "lng": 139.3397678,
+   "name": "商工組合中央金庫八王子支店",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/419682363",
+   "lat": 35.6577575,
+   "lng": 139.34003,
+   "name": "本村ビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市東町61",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/419684365",
+   "lat": 35.6593033,
+   "lng": 139.3427577,
+   "name": "京王八王子駅前ビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市明神町4丁目2-10",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/561240227",
+   "lat": 35.6575092,
+   "lng": 139.313743,
+   "name": "ダイエー",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "supermarket",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/587354660",
+   "lat": 35.6586293,
+   "lng": 139.3355978,
+   "name": "ニシカワビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市中町",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/592308734",
+   "lat": 35.6320466,
+   "lng": 139.3304267,
+   "name": "ディーシーエム",
+   "category": "商業施設",
+   "address": "東京都八王子市みなみ野1丁目31",
+   "tags": {
+    "shop": "doityourself",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/592589285",
+   "lat": 35.6565925,
+   "lng": 139.3134774,
+   "name": "豊徳住センター",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "estate_agent",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600044357",
+   "lat": 35.6575774,
+   "lng": 139.3367826,
+   "name": "アーバン橋本ビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600044457",
+   "lat": 35.6576155,
+   "lng": 139.3366552,
+   "name": "篠崎ビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600050294",
+   "lat": 35.6573485,
+   "lng": 139.33639,
+   "name": "シフォスEKビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600050413",
+   "lat": 35.6572708,
+   "lng": 139.3368085,
+   "name": "福屋ビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市三崎町39",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600051907",
+   "lat": 35.6569025,
+   "lng": 139.336613,
+   "name": "ヨーロービル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600052117",
+   "lat": 35.6571175,
+   "lng": 139.3366983,
+   "name": "第5山西ビル",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "building": "office"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/600063545",
+   "lat": 35.6568964,
+   "lng": 139.336309,
+   "name": "マルヤビル",
+   "category": "商業・業務ビル",
+   "address": "東京都八王子市三崎町613",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/602684516",
+   "lat": 35.6555407,
+   "lng": 139.3343546,
+   "name": "センチュリー21",
+   "category": "オフィス",
+   "address": "東京都八王子市寺町69",
+   "tags": {
+    "office": "estate_agent",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/679385418",
+   "lat": 35.6554473,
+   "lng": 139.31462,
+   "name": "青木ビル",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/680851635",
+   "lat": 35.6568043,
+   "lng": 139.3142067,
+   "name": "福嶋ビル",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/686750349",
+   "lat": 35.6564905,
+   "lng": 139.3145904,
+   "name": "ブックランド 島村書店",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/686750350",
+   "lat": 35.6563761,
+   "lng": 139.3146292,
+   "name": "理容 巴里院",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/693123591",
+   "lat": 35.6355217,
+   "lng": 139.3299131,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/693125153",
+   "lat": 35.6347,
+   "lng": 139.3306669,
+   "name": "西松屋",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "baby_goods",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/693125154",
+   "lat": 35.6344781,
+   "lng": 139.3305454,
+   "name": "ヴェールの丘",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "confectionery",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/799510138",
+   "lat": 35.6594693,
+   "lng": 139.3411043,
+   "name": "ジャノメミシン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "electronics",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/804828947",
+   "lat": 35.6357211,
+   "lng": 139.3270012,
+   "name": "株式会社コスメイト",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "company",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/815814181",
+   "lat": 35.655855,
+   "lng": 139.317678,
+   "name": "成光運輸（株）",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/815845118",
+   "lat": 35.6563654,
+   "lng": 139.317794,
+   "name": "サンドラッグ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "amenity": "pharmacy",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/815846228",
+   "lat": 35.6561964,
+   "lng": 139.316655,
+   "name": "大竹高等専修学校",
+   "category": "学校",
+   "address": null,
+   "tags": {
+    "amenity": "college"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/824199910",
+   "lat": 35.6572301,
+   "lng": 139.3395425,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/824199939",
+   "lat": 35.6578077,
+   "lng": 139.3387477,
+   "name": "第一シルバービル",
+   "category": "商業・業務ビル",
+   "address": "八王子市東町111",
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/824232439",
+   "lat": 35.6591917,
+   "lng": 139.3340578,
+   "name": "八王子壱番館",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/824560224",
+   "lat": 35.6539152,
+   "lng": 139.3410581,
+   "name": "八王子公共職業安定所",
+   "category": "オフィス",
+   "address": null,
+   "tags": {
+    "office": "employment_agency",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/872269169",
+   "lat": 35.6549731,
+   "lng": 139.31338,
+   "name": "コピオ",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "mall",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/888942712",
+   "lat": 35.6560554,
+   "lng": 139.3392843,
+   "name": "セレオ八王子北館",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "mall",
+    "building": "retail"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/892359214",
+   "lat": 35.6573422,
+   "lng": 139.3155116,
+   "name": "日本たばこ産業",
+   "category": "オフィス",
+   "address": "東京都八王子市台町四丁目4211",
+   "tags": {
+    "office": "company",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/945918779",
+   "lat": 35.6517488,
+   "lng": 139.3416494,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121037058",
+   "lat": 35.6576126,
+   "lng": 139.3346305,
+   "name": "セブンプラザ",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121712850",
+   "lat": 35.6575805,
+   "lng": 139.3335581,
+   "name": "ファミリーマート",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience",
+    "building": "yes"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1121837554",
+   "lat": 35.6570915,
+   "lng": 139.3379503,
+   "name": "豊栄第一ビル",
+   "category": "商業・業務ビル",
+   "address": null,
+   "tags": {
+    "building": "commercial"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1123164581",
+   "lat": 35.654967,
+   "lng": 139.3351011,
+   "name": null,
+   "category": "公共施設",
+   "address": null,
+   "tags": {
+    "office": "government",
+    "government": "tax"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1378917838",
+   "lat": 35.6593513,
+   "lng": 139.3419548,
+   "name": "明神町変電所",
+   "category": "その他",
+   "address": null,
+   "tags": {
+    "building": "commercial",
+    "power": "substation"
+   }
+  },
+  {
+   "source": "osm",
+   "sourceId": "way/1425970647",
+   "lat": 35.6586169,
+   "lng": 139.3142524,
+   "name": "セブン-イレブン",
+   "category": "商業施設",
+   "address": null,
+   "tags": {
+    "shop": "convenience",
+    "building": "yes"
+   }
+  }
+ ]
+}

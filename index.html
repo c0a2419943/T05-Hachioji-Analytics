@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>八王子エリア出店分析 | T05 昼型・夜型店舗の立地分析</title>
+  <meta name="description" content="人流データを活用した昼型・夜型店舗の立地分析ダッシュボード（東京工科大学 プロジェクト分析・管理 T05）">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17V10"/><path d="M13 17V6"/><path d="M18 17v-4"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.6-5h14.8L21 9"/><path d="M3 9h18v1.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13v8h14v-8"/><path d="M10 21v-5h4v5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+    <symbol id="i-chevrons-left" viewBox="0 0 24 24"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V2"/><path d="M6 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6a2 2 0 0 0 2 2h3zm0 0v7"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L17 22l-5-3-5 3 1.5-8.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 3v6h6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+    <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-minimize" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3M21 8h-3a2 2 0 0 1-2-2V3M3 16h3a2 2 0 0 1 2 2v3M16 21v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M22 12h-4M6 12H2M12 6V2M12 22v-4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 9l4-4 4 4"/><path d="M16 15l-4 4-4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  </svg>
+
+  <div class="app-loader" id="appLoader" role="status" aria-live="polite">
+    <div class="app-loader__inner">
+      <div class="brand-mark brand-mark--lg">T05</div>
+      <div class="spinner" aria-hidden="true"></div>
+      <p>ダッシュボードを読み込んでいます…</p>
+    </div>
+  </div>
+
+  <div class="app" id="app">
+
+    <aside class="sidebar" id="sidebar" aria-label="メインナビゲーション">
+      <div class="sidebar__brand">
+        <div class="brand-mark" aria-hidden="true">T05</div>
+        <div class="sidebar__brand-text">
+          <span class="sidebar__title">立地分析</span>
+          <span class="sidebar__subtitle">Hachioji Location Analytics</span>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav">
+        <p class="sidebar__group">分析</p>
+        <ul>
+          <li><button class="nav-item is-active" data-section="dashboard" title="ダッシュボード"><svg class="icon"><use href="#i-grid"/></svg><span>ダッシュボード</span></button></li>
+          <li><button class="nav-item" data-section="flow" title="人流分析"><svg class="icon"><use href="#i-activity"/></svg><span>人流分析</span></button></li>
+          <li><button class="nav-item" data-section="competitors" title="競合店舗分析"><svg class="icon"><use href="#i-store"/></svg><span>競合店舗分析</span></button></li>
+          <li><button class="nav-item" data-section="candidates" title="出店候補評価"><svg class="icon"><use href="#i-target"/></svg><span>出店候補評価</span></button></li>
+        </ul>
+        <p class="sidebar__group">その他</p>
+        <ul class="nav-secondary">
+          <li><button class="nav-item" data-section="about" title="プロジェクトについて"><svg class="icon"><use href="#i-info"/></svg><span>プロジェクトについて</span></button></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="sidebar__collapse" id="sidebarCollapse" aria-label="サイドバーを折りたたむ" aria-expanded="true">
+          <svg class="icon"><use href="#i-chevrons-left"/></svg><span>折りたたむ</span>
+        </button>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn topbar__menu" id="mobileMenuBtn" aria-label="メニューを開く" aria-controls="sidebar" aria-expanded="false">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+        <nav class="breadcrumb" aria-label="現在の位置">
+          <span>T05</span><span class="breadcrumb__sep">/</span><strong id="breadcrumbCurrent">ダッシュボード</strong>
+        </nav>
+        <div class="topbar__right">
+          <span class="topbar__univ">東京工科大学　プロジェクト分析・管理</span>
+        </div>
+      </header>
+
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="page-header__titles">
+          <h1 id="pageTitle">八王子エリア出店分析</h1>
+          <p class="page-header__subtitle">来訪者数データを活用した昼型・夜型飲食店の立地分析</p>
+        </div>
+
+        <form class="filters" id="filters" aria-label="分析条件" onsubmit="return false">
+          <div class="filter">
+            <label class="filter__label" for="filterArea"><svg class="icon"><use href="#i-pin"/></svg>エリア</label>
+            <select id="filterArea" class="select"></select>
+          </div>
+
+          <div class="filter filter--flow">
+            <label class="filter__label" for="filterPeriod"><svg class="icon"><use href="#i-calendar"/></svg>分析期間（人流）</label>
+            <select id="filterPeriod" class="select"></select>
+          </div>
+
+          <div class="filter filter--flow">
+            <span class="filter__label" id="lblDayType"><svg class="icon"><use href="#i-calendar"/></svg>平日・休日（人流）</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="lblDayType" data-filter="dayType">
+              <button type="button" role="radio" aria-checked="true" data-value="all" class="is-active">すべて</button>
+              <button type="button" role="radio" aria-checked="false" data-value="weekday">平日</button>
+              <button type="button" role="radio" aria-checked="false" data-value="holiday">休日</button>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn--ghost filters__reset" id="filterReset">
+            <svg class="icon"><use href="#i-reset"/></svg>条件をリセット
+          </button>
+        </form>
+        <p class="data-source" id="dataSource"></p>
+      </section>
+
+      <main class="content" id="content">
+
+        <section class="view is-active" id="view-dashboard" data-title="ダッシュボード" aria-labelledby="h-dashboard">
+          <h2 id="h-dashboard" class="sr-only">ダッシュボード</h2>
+
+          <div class="kpi-grid kpi-grid--3">
+            <article class="kpi kpi--day">
+              <div class="kpi__top">
+                <span class="kpi__icon"><svg class="icon"><use href="#i-sun"/></svg></span>
+                <span class="badge badge--day"><span data-period-text="day">11:00〜14:00</span></span>
+              </div>
+              <p class="kpi__label">昼の来訪者数</p>
+              <p class="kpi__value"><span data-kpi="day">—</span><small data-kpi-unit="day"></small></p>
+              <p class="kpi__desc">1時間あたりの平均（1日平均）</p>
+            </article>
+
+            <article class="kpi kpi--night">
+              <div class="kpi__top">
+                <span class="kpi__icon"><svg class="icon"><use href="#i-moon"/></svg></span>
+                <span class="badge badge--night"><span data-period-text="night">18:00〜21:00</span></span>
+              </div>
+              <p class="kpi__label">夜の来訪者数</p>
+              <p class="kpi__value"><span data-kpi="night">—</span><small data-kpi-unit="night"></small></p>
+              <p class="kpi__desc">1時間あたりの平均（1日平均）</p>
+            </article>
+
+            <article class="kpi kpi--neutral">
+              <div class="kpi__top">
+                <span class="kpi__icon"><svg class="icon"><use href="#i-bars"/></svg></span>
+              </div>
+              <p class="kpi__label">昼と夜の比較</p>
+              <p class="kpi__compare" data-kpi="compare">—</p>
+              <div class="split" data-kpi="split" aria-hidden="true"><i class="split__day"></i><i class="split__night"></i></div>
+              <p class="kpi__desc" data-kpi="compareNote">昼・夜の来訪者数の差</p>
+            </article>
+          </div>
+
+          <article class="card card--chart">
+            <header class="card__head">
+              <div><h3>時間帯別の来訪者数</h3><p class="card__sub" id="hourlySub">1時間あたりの来訪者数（1日平均）。色の帯は分析時間帯（<span class="txt-day">昼</span>・<span class="txt-night">夜</span>）</p></div>
+            </header>
+            <div class="chart-box chart-box--tall">
+              <canvas id="chartHourly" aria-label="時間帯別の来訪者数グラフ" role="img"></canvas>
+              <div class="chart-empty"><svg class="icon"><use href="#i-activity"/></svg><p>データなし</p></div>
+            </div>
+          </article>
+
+          <div class="grid grid--map">
+            <article class="card card--chart card--fill">
+              <header class="card__head">
+                <div><h3>エリア比較</h3><p class="card__sub">エリアごとの昼・夜の来訪者数（人/時）。エリアは重なる場合があるため合計しません</p></div>
+              </header>
+              <div class="chart-box chart-box--tall">
+                <canvas id="chartAreas" aria-label="エリア比較グラフ" role="img"></canvas>
+                <div class="chart-empty"><svg class="icon"><use href="#i-bars"/></svg><p>データなし</p></div>
+              </div>
+            </article>
+
+            <article class="card card--map" id="mainMapCard">
+              <header class="card__head">
+                <div>
+                  <h3>地図</h3>
+                  <p class="card__sub">選択中のエリアと半径500mの範囲（店舗・施設は取得時点の情報）</p>
+                </div>
+                <div class="map-tools">
+                  <button class="icon-btn" data-map-action="reset" data-map="main" aria-label="地図の位置をリセット" title="位置をリセット"><svg class="icon"><use href="#i-crosshair"/></svg></button>
+                  <button class="icon-btn" data-map-action="fullscreen" data-map="main" aria-label="全画面表示" title="全画面表示"><svg class="icon"><use href="#i-maximize"/></svg></button>
+                </div>
+              </header>
+              <div class="layer-bar" id="mainLayerBar" role="group" aria-label="地図の表示"></div>
+              <div class="map-wrap">
+                <div class="map" id="mainMap" role="application" aria-label="八王子駅周辺の地図"></div>
+                <div class="map-fallback" hidden>
+                  <svg class="icon"><use href="#i-alert"/></svg>
+                  <p>地図を読み込めませんでした。インターネット接続を確認してください。</p>
+                </div>
+              </div>
+              <p class="map-missing" id="mapMissing" hidden></p>
+            </article>
+          </div>
+
+          <article class="card">
+            <header class="card__head">
+              <div><h3>出店候補の評価</h3><p class="card__sub" id="dashEvalSub">選択中のエリアの評価（100点満点）</p></div>
+              <button class="btn btn--sm btn--ghost" data-goto="candidates">詳しく見る<svg class="icon"><use href="#i-chevron-right"/></svg></button>
+            </header>
+            <div class="grid grid--2 grid--flush" id="dashEval"></div>
+          </article>
+        </section>
+
+        <section class="view" id="view-flow" data-title="人流分析" aria-labelledby="h-flow">
+          <div class="view__head">
+            <div>
+              <h2 id="h-flow">人流分析</h2>
+              <p>来訪者数＝そのエリアに滞在した人の数（通行量ではありません）。時間帯の値は合計しません</p>
+            </div>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="card card--chart">
+              <header class="card__head">
+                <div><h3>平日と休日の比較</h3><p class="card__sub">選択中のエリア・期間の来訪者数（人/時）</p></div>
+              </header>
+              <div class="chart-box">
+                <canvas id="chartWeek" aria-label="平日と休日の比較グラフ" role="img"></canvas>
+                <div class="chart-empty"><svg class="icon"><use href="#i-calendar"/></svg><p>データなし</p></div>
+              </div>
+            </article>
+
+            <article class="card card--chart">
+              <header class="card__head">
+                <div><h3>月別の比較</h3><p class="card__sub">選択中のエリアの月ごとの来訪者数（人/時）</p></div>
+              </header>
+              <div class="chart-box">
+                <canvas id="chartMonthly" aria-label="月別の比較グラフ" role="img"></canvas>
+                <div class="chart-empty"><svg class="icon"><use href="#i-activity"/></svg><p>データなし</p></div>
+              </div>
+            </article>
+          </div>
+
+          <article class="card card--table">
+            <header class="card__head">
+              <div><h3>エリア別の来訪者数</h3><p class="card__sub">列名をクリックすると並び替えできます。値は1時間あたりの平均（1日平均）</p></div>
+            </header>
+            <div class="table-wrap">
+              <table class="table" id="compareTable">
+                <thead>
+                  <tr>
+                    <th scope="col"><button class="th-sort" data-sort="order">エリア<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col" class="num"><button class="th-sort" data-sort="day">昼の来訪者数<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col" class="num"><button class="th-sort" data-sort="night">夜の来訪者数<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col" class="num"><button class="th-sort" data-sort="ratio">夜 ÷ 昼<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col" class="num"><button class="th-sort" data-sort="peak">最も多い時間<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col">地図の位置</th>
+                  </tr>
+                </thead>
+                <tbody id="compareBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section class="view" id="view-competitors" data-title="競合店舗分析" aria-labelledby="h-competitors">
+          <div class="view__head">
+            <div>
+              <h2 id="h-competitors">競合店舗分析</h2>
+            </div>
+          </div>
+
+          <p class="data-source" id="storeStatus"></p>
+          <p class="note note--warn" id="storeAreaNote" hidden></p>
+          <div class="mini-stats" id="competitorStats"></div>
+          <p class="note note--top" id="dupNote" hidden></p>
+
+          <div class="grid grid--competitor">
+            <article class="card card--chart">
+              <header class="card__head"><div><h3>店舗の種類</h3><p class="card__sub">カテゴリ別の店舗数</p></div></header>
+              <div class="chart-box chart-box--doughnut">
+                <canvas id="chartCategory" aria-label="店舗の種類のグラフ" role="img"></canvas>
+                <div class="chart-empty"><svg class="icon"><use href="#i-store"/></svg><p>データ準備中</p></div>
+              </div>
+              <ul class="legend-list" id="categoryLegend"></ul>
+            </article>
+
+            <article class="card card--map" id="compMapCard">
+              <header class="card__head">
+                <div><h3>競合店舗マップ</h3><p class="card__sub map-legend"><span class="txt-day">ランチ営業</span>・<span class="txt-night">深夜営業</span>・<span class="txt-both">両方</span>・<span class="muted">その他</span></p></div>
+                <div class="map-tools">
+                  <button class="icon-btn" data-map-action="reset" data-map="comp" aria-label="地図の位置をリセット" title="位置をリセット"><svg class="icon"><use href="#i-crosshair"/></svg></button>
+                  <button class="icon-btn" data-map-action="fullscreen" data-map="comp" aria-label="全画面表示" title="全画面表示"><svg class="icon"><use href="#i-maximize"/></svg></button>
+                </div>
+              </header>
+              <div class="map-wrap map-wrap--sm">
+                <div class="map" id="compMap" role="application" aria-label="競合店舗の地図"></div>
+                <div class="map-fallback" hidden>
+                  <svg class="icon"><use href="#i-alert"/></svg>
+                  <p>地図を読み込めませんでした。インターネット接続を確認してください。</p>
+                </div>
+                <div class="map-note" id="compMapNote">データ準備中</div>
+              </div>
+            </article>
+          </div>
+
+          <article class="card card--table">
+            <div class="toolbar">
+              <div class="search">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <input type="search" id="storeSearch" class="input" placeholder="店舗名で検索" aria-label="店舗名で検索">
+              </div>
+              <select id="storeCategory" class="select" aria-label="店舗の種類で絞り込み">
+                <option value="all">すべての種類</option>
+              </select>
+              <select id="storeType" class="select" aria-label="競合の区分で絞り込み">
+                <option value="all">昼型・夜型（すべて）</option>
+                <option value="lunch">昼型（ランチ営業）</option>
+                <option value="late">夜型（深夜営業）</option>
+                <option value="unknown">営業時間が不明</option>
+              </select>
+              <span class="toolbar__count" id="storeCount">0 件</span>
+            </div>
+            <div class="table-wrap table-wrap--scroll">
+              <table class="table" id="storeTable">
+                <thead>
+                  <tr>
+                    <th scope="col"><button class="th-sort" data-sort="name">店舗名<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col"><button class="th-sort" data-sort="category">店舗の種類<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col">営業時間</th>
+                    <th scope="col">昼型・夜型</th>
+                    <th scope="col" class="num"><button class="th-sort" data-sort="dist">エリア中心から<svg class="icon"><use href="#i-sort"/></svg></button></th>
+                    <th scope="col" class="center">地図</th>
+                  </tr>
+                </thead>
+                <tbody id="storeBody"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="card card--table" id="facilityCard">
+            <header class="card__head">
+              <div><h3>周辺施設</h3><p class="card__sub">選択中のエリアの中心から半径500mのオフィス・商業施設・公共施設・学校（OpenStreetMap のタグで分類）</p></div>
+            </header>
+            <ul class="type-counts" id="facilityStats"></ul>
+            <div class="toolbar">
+              <select id="facilityType" class="select" aria-label="施設の種類で絞り込み">
+                <option value="all">すべての種類</option>
+              </select>
+              <span class="toolbar__count" id="facilityCount">0 件</span>
+            </div>
+            <div class="table-wrap table-wrap--scroll">
+              <table class="table" id="facilityTable">
+                <thead>
+                  <tr>
+                    <th scope="col">施設名</th>
+                    <th scope="col">種類</th>
+                    <th scope="col" class="num">エリア中心から</th>
+                  </tr>
+                </thead>
+                <tbody id="facilityBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section class="view" id="view-candidates" data-title="出店候補評価" aria-labelledby="h-candidates">
+          <div class="view__head">
+            <div>
+              <h2 id="h-candidates">出店候補評価</h2>
+              <p>5つの評価項目（人流量30・時間帯別の人流20・休日の人流15・競合店舗の状況20・周辺環境15）を1〜5で評価し、（評価 ÷ 5）× 配点 の合計（100点満点）で比較します</p>
+            </div>
+            <div class="segmented segmented--lg" role="tablist" aria-label="店舗のタイプ" id="evalModeTabs">
+              <button type="button" role="tab" aria-selected="true" data-mode="day" class="is-active seg-day"><svg class="icon"><use href="#i-sun"/></svg>昼型店舗</button>
+              <button type="button" role="tab" aria-selected="false" data-mode="night" class="seg-night"><svg class="icon"><use href="#i-moon"/></svg>夜型店舗</button>
+            </div>
+          </div>
+
+          <div id="evalList" class="eval-list"></div>
+
+          <details class="card settings" id="evalSettings">
+            <summary><span><b>評価基準の設定</b><small>実データを1〜5の評価に変換する基準（チームで決定後に入力）</small></span><span class="badge badge--warn" id="ruleStatus">未設定</span></summary>
+            <div class="settings__body">
+              <div class="settings__common">
+                <label>集計する半径 <input type="number" class="input input--sm" id="setRadius" min="50" max="3000" step="50"> m</label>
+                <label>夜の競合：<input type="number" class="input input--sm" id="setLateHour" min="0" max="11" step="1">:00 以降まで営業</label>
+              </div>
+              <div class="table-wrap">
+                <table class="table table--compact" id="thresholdTable"></table>
+              </div>
+              <p class="note"><svg class="icon"><use href="#i-info"/></svg><span>「5」「4」「3」「2」の列に、その評価になる境界の値を入力します（それ以外は「1」）。空欄の項目は「評価準備中」と表示します。</span></p>
+              <div class="weights__actions">
+                <button type="button" class="btn btn--ghost btn--sm" id="thresholdClear"><svg class="icon"><use href="#i-reset"/></svg>この店舗タイプの基準を空にする</button>
+                <button type="button" class="btn btn--primary btn--sm" id="thresholdSave"><svg class="icon"><use href="#i-check"/></svg>保存</button>
+              </div>
+            </div>
+          </details>
+
+          <p class="disclaimer"><svg class="icon"><use href="#i-alert"/></svg>本評価は来訪者数・競合店舗・周辺施設のデータにもとづく立地の比較です。来訪者数の多さは売上・利益・事業の成功を保証するものではありません。</p>
+        </section>
+
+        <section class="view" id="view-about" data-title="プロジェクトについて" aria-labelledby="h-about">
+          <div class="view__head">
+            <div>
+              <h2 id="h-about">プロジェクトについて</h2>
+              <p>昼型・夜型店舗の立地分析</p>
+            </div>
+          </div>
+
+          <div class="about-hero card">
+            <div class="about-hero__mark brand-mark brand-mark--lg">T05</div>
+            <div>
+              <p class="eyebrow">東京工科大学　プロジェクト分析・管理</p>
+              <h3>八王子市の人流データを活用した新規出店エリア分析</h3>
+              <p class="about-hero__q">「昼型店舗と夜型店舗は、それぞれどのような場所に出店すると良いのか。」</p>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <article class="card about-card about-card--wide">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-flag"/></svg></span>
+              <h3>プロジェクトの目的</h3>
+              <p>昼と夜の人流データを比較し、それぞれの時間帯に合った出店場所を調べます。また、競合店舗や周辺施設の情報も使い、出店を考えている企業に役立つ情報を提供することを目的としています。</p>
+            </article>
+
+            <article class="card about-card">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <h3>分析対象</h3>
+              <p>八王子駅周辺（半径500m）<br><span class="muted">比較：八王子駅北口・南口、西八王子駅北口・南口、八王子みなみ野駅北口・南口</span></p>
+            </article>
+
+            <article class="card about-card about-card--wide">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-activity"/></svg></span>
+              <h3>分析方法</h3>
+              <p>人流データを使って、昼と夜、平日と休日の違いを比較します。さらに、競合店舗や周辺施設の情報をもとに、出店候補エリアを評価します。</p>
+            </article>
+
+            <article class="card about-card">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-database"/></svg></span>
+              <h3>使用予定データ</h3>
+              <ul class="check-list">
+                <li>Agoop マチレポ（人流）</li>
+                <li>ホットペッパー グルメサーチAPI（競合店舗）</li>
+                <li>OpenStreetMap（競合店舗・地図）</li>
+              </ul>
+            </article>
+
+            <article class="card about-card">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-code"/></svg></span>
+              <h3>開発技術</h3>
+              <ul class="chip-list">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Leaflet.js</li><li>Chart.js</li>
+              </ul>
+            </article>
+
+            <article class="card about-card">
+              <span class="about-card__icon"><svg class="icon"><use href="#i-users"/></svg></span>
+              <h3>チーム</h3>
+              <p>T05 – プロジェクト分析・管理</p>
+            </article>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>© T05 プロジェクト分析・管理　東京工科大学</span>
+        <span class="footer__credits">
+          人流データ：Agoop マチレポ　｜　店舗データ：<a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">ホットペッパーグルメ Webサービス</a>　｜　地図・店舗データ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>（<a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL</a>）
+        </span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal__head">
+        <h3 id="modalTitle"></h3>
+        <button class="icon-btn" data-close-modal aria-label="閉じる"><svg class="icon"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="modal__body" id="modalBody"></div>
+      <footer class="modal__foot" id="modalFoot"></footer>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
